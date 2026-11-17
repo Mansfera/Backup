@@ -195,6 +195,18 @@ cp "$HOME/.ssh/com.mansfera.ssh-agent.plist" "$AGENT_PLIST"
 launchctl bootout "gui/$(id -u)" "$AGENT_PLIST" 2>/dev/null
 launchctl bootstrap "gui/$(id -u)" "$AGENT_PLIST"
 
+# Lock the screen when the last YubiKey is unplugged (~/.config/yubikey-lock).
+# macOS's own tokenRemovalAction only works for sessions logged in WITH the card.
+LOCK_PLIST="$HOME/Library/LaunchAgents/com.mansfera.yubikey-lock.plist"
+mkdir -p "$HOME/.local/bin"
+if swiftc -O -o "$HOME/.local/bin/yubikey-lock" "$HOME/.config/yubikey-lock/yubikey-lock.swift"; then
+    cp "$HOME/.config/yubikey-lock/com.mansfera.yubikey-lock.plist" "$LOCK_PLIST"
+    launchctl bootout "gui/$(id -u)" "$LOCK_PLIST" 2>/dev/null
+    launchctl bootstrap "gui/$(id -u)" "$LOCK_PLIST"
+else
+    echo "    ⚠️  yubikey-lock didn't build - unplugging the YubiKey won't lock the screen"
+fi
+
 step "Last question"
 printf "    Signed in to the App Store? (needed for Xcode, Office, etc.) Press Enter when done "
 read -r _
