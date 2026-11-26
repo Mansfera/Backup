@@ -1,3 +1,4 @@
+tap "driceroland/tap"
 tap "mansfera/tap", trusted: true
 tap "nikgrbn/tap"
 tap "planetscale/tap", trusted: { formulae: ["pscale"] }
@@ -9,6 +10,8 @@ tap "zerobrewhq/tap"
 brew "apktool"
 # Official Amazon AWS command-line interface
 brew "awscli"
+# Parser generator
+brew "bison"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
@@ -29,6 +32,8 @@ brew "eza"
 brew "fastfetch"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# Fast Lexical Analyzer, generates Scanners (tokenizers)
+brew "flex"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # Generate pixel-perfect macOS folder icons in the native style
@@ -55,12 +60,18 @@ brew "iperf3"
 brew "jq"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.14"
+# Next-gen compiler infrastructure
+brew "llvm"
+# LLVM Project Linker
+brew "lld"
 # Securely transfers data between computers
 brew "magic-wormhole"
 # Mac App Store command-line interface
 brew "mas"
 # Java-based project management
 brew "maven"
+# Minimalist GNU for Windows and GCC cross-compilers
+brew "mingw-w64"
 # NCurses Disk Usage
 brew "ncdu"
 # Ambitious Vim-fork focused on extensibility and agility
@@ -79,6 +90,8 @@ brew "openjdk@21"
 brew "openssh"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
+# Package compiler and linker metadata toolkit
+brew "pkgconf"
 # Object-relational database system
 brew "postgresql@18", link: true
 # Theme for zsh
@@ -127,6 +140,8 @@ brew "teamookla/speedtest/speedtest"
 brew "zerobrewhq/tap/zerobrew", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
+# Command-line interface for 1Password
+cask "1password-cli"
 # Android SDK component
 cask "android-platform-tools"
 # Tools for building Android applications
@@ -143,22 +158,20 @@ cask "betaflight-configurator"
 cask "betterdisplay"
 # 3D model editor for boxy models and pixel art textures
 cask "blockbench"
-# Hardware benchmarking utility
-cask "cinebench"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Terminal-based AI coding assistant
 cask "claude-code"
-# Write, edit, and chat about your code with AI
-cask "cursor"
 # Drive health diagnostic & monitoring tool
 cask "drivedx"
+# Use a DualSense (PS5) controller as keyboard and mouse
+cask "mansfera/tap/ds5-connect", trusted: true
+# Use the DualSense controller's touchpad as a Mac trackpad
+cask "mansfera/tap/dualpad", trusted: true
 # Launcher for *Epic Games* games
 cask "epic-games"
-# Collaborative team software
-cask "figma"
-# Tool to measure the computer system's performance
-cask "geekbench"
+# Chat for friends, groups, and communities with text, voice, and video
+cask "fluxer"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Web browser
@@ -203,12 +216,12 @@ cask "orbstack"
 cask "parallels"
 # Minecraft launcher
 cask "prismlauncher"
-# HTTP debugging proxy
-cask "proxyman"
 # Imaging utility to install operating systems to a microSD card
 cask "raspberry-pi-imager"
 # Control your tools with a few keystrokes
 cask "raycast"
+# Browser with nothing in the way
+cask "driceroland/tap/search", trusted: true
 # Tool that provides consistent, highly configurable symbols for apps
 cask "sf-symbols"
 # Instant messaging application focusing on security
@@ -233,6 +246,8 @@ cask "tunnelbear"
 cask "utm"
 # Custom Discord App
 cask "vesktop"
+# Open-source code editor
+cask "visual-studio-code"
 # Menu bar toolkit with keep-awake, system monitor and volume mixer
 cask "vorssaint"
 # Native desktop client for WhatsApp
@@ -241,7 +256,6 @@ cask "whatsapp"
 cask "zoom"
 mas "1Password for Safari", id: 1569813296
 mas "Apple Configurator", id: 1037126344
-mas "Blackmagic Disk Speed Test", id: 425264550
 mas "CATO", id: 6471651458
 mas "Developer", id: 640199958
 mas "Keynote", id: 409183694
@@ -256,35 +270,44 @@ mas "Xcode", id: 497799835
 mas "Yubico Authenticator", id: 1497506650
 vscode "a5hk.night-coder"
 vscode "adpyke.codesnap"
-vscode "anthropic.claude-code"
-vscode "anysphere.remote-containers"
-vscode "anysphere.remote-ssh"
-vscode "anysphere.remote-wsl"
+vscode "biomejs.biome"
+vscode "blockceptionltd.blockceptionvscodeminecraftbedrockdevelopmentextension"
 vscode "bradlc.vscode-tailwindcss"
 vscode "codezombiech.gitignore"
-vscode "dbaeumer.vscode-eslint"
 vscode "eamodio.gitlens"
-vscode "esbenp.prettier-vscode"
+vscode "eenaree.webstorm-new-dark"
+vscode "figma.figma-vscode-extension"
+vscode "github.remotehub"
 vscode "github.vscode-github-actions"
 vscode "github.vscode-pull-request-github"
-vscode "irongeek.vscode-env"
-vscode "midudev.better-svg"
-vscode "ms-azuretools.vscode-containers"
+vscode "levertion.mcjson"
 vscode "ms-azuretools.vscode-docker"
+vscode "ms-vscode-remote.remote-ssh"
+vscode "ms-vscode-remote.remote-ssh-edit"
+vscode "ms-vscode-remote.remote-wsl"
+vscode "ms-vscode-remote.vscode-remote-extensionpack"
+vscode "ms-vscode.remote-explorer"
+vscode "ms-vscode.remote-repositories"
+vscode "ms-vscode.remote-server"
 vscode "ms-vscode.vscode-typescript-next"
 vscode "msjsdiag.vscode-react-native"
+vscode "nextbook.file-and-folder-icons"
 vscode "oracle.oracle-java"
-vscode "oxc.oxc-vscode"
 vscode "pkief.material-icon-theme"
 vscode "redhat.java"
 vscode "redhat.vscode-xml"
 vscode "redhat.vscode-yaml"
-vscode "septwong.vscode-webstorm-theme"
+vscode "sakata.night-owl-colorful-html"
+vscode "stevertus.mcscript"
+vscode "third774.paper-owl"
 vscode "vincaslt.highlight-matching-tag"
+vscode "vscjava.migrate-java-to-azure"
 vscode "vscjava.vscode-gradle"
 vscode "vscjava.vscode-java-debug"
 vscode "vscjava.vscode-java-dependency"
 vscode "vscjava.vscode-java-pack"
 vscode "vscjava.vscode-java-test"
+vscode "vscjava.vscode-java-upgrade"
 vscode "vscjava.vscode-maven"
+vscode "weiyuwang.dark-plus-oled"
 vscode "yoavbls.pretty-ts-errors"
