@@ -251,9 +251,9 @@ cat <<'EOF'
  Manual checklist
 ────────────────────────────────────────────────────────────────────
  [ ] Raycast: finish the import dialog (export password)
- [ ] System Settings → Privacy & Security: allow Karabiner driver,
-     Accessibility for Raycast / Karabiner / BetterDisplay /
-     Ice / AlDente, VPN configs for Tailscale / TunnelBear
+ [ ] System Settings → Privacy & Security: Accessibility for
+     Raycast / BetterDisplay / Ice / AlDente, VPN configs for
+     Tailscale / TunnelBear
  [ ] Sign in to apps (browsers, Google Drive, Telegram, Discord…)
  [ ] Not on Homebrew, install by hand if needed: FinderMenu
      (samiyuru), Scarab, ExpressLRS Configurator
