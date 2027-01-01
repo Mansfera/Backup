@@ -3,11 +3,7 @@ tap "mansfera/tap", trusted: true
 tap "nikgrbn/tap"
 tap "notprotonnot/notproton"
 tap "planetscale/tap", trusted: { formulae: ["pscale"] }
-tap "ralph/spotifly", trusted: { casks: ["spotifly"] }
-tap "smartthingscommunity/smartthings"
 tap "teamookla/speedtest", trusted: true
-tap "thusvill/livewallpaper", trusted: true
-tap "zerobrewhq/tap"
 # Tool for reverse engineering 3rd party, closed, binary Android apps
 brew "apktool"
 # Official Amazon AWS command-line interface
@@ -18,8 +14,6 @@ brew "bison"
 brew "btop"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
 brew "bun"
-# Statistics utility to count lines of code
-brew "cloc"
 # Cloudflare Tunnel client (formerly Argo Tunnel)
 brew "cloudflared"
 # GNU File, Shell, and Text utilities
@@ -82,8 +76,6 @@ brew "neovim"
 brew "nmap"
 # Open-source, cross-platform JavaScript runtime environment
 brew "node"
-# Classic snake game with textual interface
-brew "nsnake"
 # Create, run, and share large language models (LLMs)
 brew "ollama"
 # Development kit for the Java programming language
@@ -94,8 +86,6 @@ brew "openssh"
 brew "pipx"
 # Package compiler and linker metadata toolkit
 brew "pkgconf"
-# Object-relational database system
-brew "postgresql@18", link: true
 # Theme for zsh
 brew "powerlevel10k"
 # CLI for PlanetScale Database
@@ -134,12 +124,8 @@ brew "yt-dlp"
 brew "yubico-piv-tool"
 # Adds New File, Open Terminal Here and more to Finder's right-click menu
 brew "nikgrbn/tap/finder-menu", trusted: true
-# Command-line Interface for the SmartThings APIs
-brew "smartthingscommunity/smartthings/smartthings", trusted: true
 # Ookla Speedtest
 brew "teamookla/speedtest/speedtest"
-# Fast package manager for Homebrew packages, written in Rust
-brew "zerobrewhq/tap/zerobrew", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
 # Command-line interface for 1Password
@@ -150,12 +136,8 @@ cask "android-platform-tools"
 cask "android-studio"
 # Allows connection to a computer remotely
 cask "anydesk"
-# Chromium based browser
-cask "arc"
 # Chromium-based web browser with a vertical tab sidebar
 cask "ardia"
-# Configuration tool for the Betaflight firmware
-cask "betaflight-configurator"
 # Display management tool
 cask "betterdisplay"
 # 3D model editor for boxy models and pixel art textures
@@ -178,22 +160,16 @@ cask "etcher"
 cask "fluxer"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-# Web browser
-cask "google-chrome"
 # Client for the Google Drive storage service
 cask "google-drive"
 # Write, edit, and chat about your code with AI
 cask "grok-build-app"
 # Video stabilization using gyroscope data
 cask "gyroflow"
-# Chromium-based web browser
-cask "helium-browser"
 # Jellyfin desktop client
 cask "jellyfin-media-player"
 # Menu bar manager
 cask "jordanbaird-ice"
-# Keyboard customiser
-cask "karabiner-elements"
 # File archiver
 cask "keka"
 # App to manage software development and track bugs
@@ -220,10 +196,6 @@ cask "obs"
 cask "onedrive"
 # Replacement for Docker Desktop
 cask "orbstack"
-# Desktop virtualization software
-cask "parallels"
-# Minecraft launcher
-cask "prismlauncher"
 # Imaging utility to install operating systems to a microSD card
 cask "raspberry-pi-imager"
 # Control your tools with a few keystrokes
@@ -232,8 +204,6 @@ cask "raycast"
 cask "sf-symbols"
 # Instant messaging application focusing on security
 cask "signal"
-# Communicate and share information between devices
-cask "soduto"
 # Music streaming service
 cask "spotify"
 # Video game digital distribution service
@@ -244,8 +214,6 @@ cask "sublime-text"
 cask "tableplus"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
-# Web browser
-cask "thebrowsercompany-dia"
 # VPN client for secure internet access and private browsing
 cask "tunnelbear"
 # Virtual machines UI using QEMU
@@ -260,8 +228,6 @@ cask "vorssaint"
 cask "whatsapp"
 # Network monitoring and troubleshooting tool
 cask "wifiman"
-# Video communication and virtual meeting platform
-cask "zoom"
 mas "1Password for Safari", id: 1569813296
 mas "Apple Configurator", id: 1037126344
 mas "CATO", id: 6471651458
