@@ -1,7 +1,9 @@
 tap "driceroland/tap"
 tap "mansfera/tap", trusted: true
 tap "nikgrbn/tap"
+tap "notprotonnot/notproton"
 tap "planetscale/tap", trusted: { formulae: ["pscale"] }
+tap "ralph/spotifly", trusted: { casks: ["spotifly"] }
 tap "smartthingscommunity/smartthings"
 tap "teamookla/speedtest", trusted: true
 tap "thusvill/livewallpaper", trusted: true
@@ -150,8 +152,8 @@ cask "android-studio"
 cask "anydesk"
 # Chromium based browser
 cask "arc"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
+# Chromium-based web browser with a vertical tab sidebar
+cask "ardia"
 # Configuration tool for the Betaflight firmware
 cask "betaflight-configurator"
 # Display management tool
@@ -170,6 +172,8 @@ cask "mansfera/tap/ds5-connect", trusted: true
 cask "mansfera/tap/dualpad", trusted: true
 # Launcher for *Epic Games* games
 cask "epic-games"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Chat for friends, groups, and communities with text, voice, and video
 cask "fluxer"
 # Terminal emulator that uses platform-native UI and GPU acceleration
@@ -178,10 +182,14 @@ cask "ghostty"
 cask "google-chrome"
 # Client for the Google Drive storage service
 cask "google-drive"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Video stabilization using gyroscope data
 cask "gyroflow"
 # Chromium-based web browser
 cask "helium-browser"
+# Jellyfin desktop client
+cask "jellyfin-media-player"
 # Menu bar manager
 cask "jordanbaird-ice"
 # Keyboard customiser
@@ -190,8 +198,6 @@ cask "karabiner-elements"
 cask "keka"
 # App to manage software development and track bugs
 cask "linear"
-# Animated desktop wallpapers
-cask "thusvill/livewallpaper/livewallpaper"
 # Connect to your Android devices
 cask "macdroid"
 # Email as chat: several mail accounts shown as a messenger
@@ -204,6 +210,8 @@ cask "modrinth"
 cask "notion"
 # Calendar for professionals and teams
 cask "notion-calendar"
+# Makes Steam Play and CrossOver work together
+cask "notprotonnot/notproton/notproton", trusted: true
 # Cloud gaming platform
 cask "nvidia-geforce-now"
 # Open-source software for live streaming and screen recording
@@ -220,8 +228,6 @@ cask "prismlauncher"
 cask "raspberry-pi-imager"
 # Control your tools with a few keystrokes
 cask "raycast"
-# Browser with nothing in the way
-cask "driceroland/tap/search", trusted: true
 # Tool that provides consistent, highly configurable symbols for apps
 cask "sf-symbols"
 # Instant messaging application focusing on security
@@ -252,6 +258,8 @@ cask "visual-studio-code"
 cask "vorssaint"
 # Native desktop client for WhatsApp
 cask "whatsapp"
+# Network monitoring and troubleshooting tool
+cask "wifiman"
 # Video communication and virtual meeting platform
 cask "zoom"
 mas "1Password for Safari", id: 1569813296
@@ -270,6 +278,7 @@ mas "Xcode", id: 497799835
 mas "Yubico Authenticator", id: 1497506650
 vscode "a5hk.night-coder"
 vscode "adpyke.codesnap"
+vscode "anthropic.claude-code"
 vscode "biomejs.biome"
 vscode "blockceptionltd.blockceptionvscodeminecraftbedrockdevelopmentextension"
 vscode "bradlc.vscode-tailwindcss"
@@ -281,7 +290,9 @@ vscode "github.remotehub"
 vscode "github.vscode-github-actions"
 vscode "github.vscode-pull-request-github"
 vscode "levertion.mcjson"
+vscode "ms-azuretools.vscode-containers"
 vscode "ms-azuretools.vscode-docker"
+vscode "ms-vscode-remote.remote-containers"
 vscode "ms-vscode-remote.remote-ssh"
 vscode "ms-vscode-remote.remote-ssh-edit"
 vscode "ms-vscode-remote.remote-wsl"
