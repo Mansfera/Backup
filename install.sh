@@ -63,10 +63,17 @@ gh auth status >/dev/null 2>&1 ||
 step "Dotfiles"
 [ -d "$DOTFILES_PATH/.git" ] || gh repo clone "$DOTFILES_REPO" "$DOTFILES_PATH" || die "clone dotfiles failed"
 # Real dirs first, so stow links single files instead of whole app folders
-# (otherwise apps would dump their caches into the dotfiles repo).
+# (otherwise apps would dump their caches, and ssh its private keys, into the
+# dotfiles repo).
 mkdir -p "$HOME/.config" \
+         "$HOME/.ssh" \
          "$HOME/Library/Application Support/Cursor/User" \
          "$HOME/Library/Application Support/Sublime Text/Packages/User"
+# gh auth login writes its credential helper to a real ~/.gitconfig, which stow
+# refuses to replace. The dotfiles copy already has that helper.
+if [ -f "$HOME/.gitconfig" ] && [ ! -L "$HOME/.gitconfig" ]; then
+    mv "$HOME/.gitconfig" "$HOME/.gitconfig.pre-stow"
+fi
 ( cd "$DOTFILES_PATH" && stow . ) || die "stow failed - move the conflicting files away and re-run"
 
 # After stow, and told to keep .zshrc, otherwise it replaces the dotfiles symlink.
